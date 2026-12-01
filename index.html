@@ -54,26 +54,23 @@ footer{padding:28px 0 40px;color:var(--muted);font: .7rem "DM Mono",monospace;di
 <section class="section" id="skills"><div class="section-head"><span class="index">03 / TOOLKIT</span><div><h2>Tools I work<br>and learn with.</h2></div></div><div class="skill-layout"><p class="skill-intro">A practical toolkit that grows as I take on new problems and projects.</p><div class="skill-groups"><div class="skill-group"><h3>Frontend</h3><p>HTML5<br>CSS3<br>JavaScript<br>React</p></div><div class="skill-group"><h3>Development</h3><p>Git & GitHub<br>Visual Studio Code<br>Fetch API</p></div><div class="skill-group"><h3>Good practice</h3><p>Responsive design<br>Web accessibility<br>Form validation</p></div><div class="skill-group"><h3>Exploring</h3><p>Software development<br>Artificial intelligence<br>Mathematics</p></div></div></div></section>
 <hr class="rule">
 <section class="section" id="education"><div class="section-head"><span class="index">04 / EDUCATION</span><div><h2>Where I’m<br>building my base.</h2></div></div><div class="edu"><div><h3>Gachon University</h3><p>Undergraduate student</p></div><span class="mono">SOUTH KOREA</span></div></section>
-<hr class="rule">
-<div class="project">
-    <span class="project-no">04</span>
+<form id="myForm">
+  <input type="text" id="name" placeholder="Enter your name" required>
+  <input type="email" id="email" placeholder="Enter your email" required>
+  <button type="submit">Submit</button>
+</form>
 
-    <div class="project-content">
-        <h3>Week 9 – E3: Sign Up Form</h3>
-        <p>Interactive account registration form with input validation.</p>
+<script>
+  document.getElementById("myForm").addEventListener("submit", function(event) {
+    event.preventDefault();
 
-        <iframe
-            src="https://vishal01-max.github.io/louis0/week9/E3.html"
-            title="Week 9 E3 Sign Up Form"
-            width="100%"
-            height="650"
-            loading="lazy"
-            style="border: none; border-radius: 12px; background: white;">
-        </iframe>
-    </div>
-
-    <span class="project-type">HTML · CSS · JavaScript</span>
-</div>
+    if (this.checkValidity()) {
+      alert("Form submitted successfully!");
+    } else {
+      this.reportValidity();
+    }
+  });
+</script>
 <section class="section" id="contact"><div class="contact-panel"><div><div class="eyebrow">05 / GET IN TOUCH</div><h2>Let’s build<br>something.</h2></div><a href="https://github.com/vishal01-max" target="_blank" rel="noopener noreferrer">Find me on GitHub ↗</a></div></section>
 </main>
 <footer class="wrap"><span>© <span id="year">2026</span> Vishal Bohara</span><span>Designed & built with care</span><a href="https://github.com/vishal01-max" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></footer>
